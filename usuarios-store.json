@@ -1,0 +1,92 @@
+{
+  "grupos": [
+    {
+      "id": "admin",
+      "nome": "Administrador",
+      "descricao": "Acesso total ao sistema",
+      "permissoes": {
+        "dashboard": true,
+        "nao_conformidades": true,
+        "riscos": true,
+        "soa": true,
+        "politicas": true,
+        "contexto": true,
+        "processos": true,
+        "objetivos": true,
+        "mudancas": true,
+        "usuarios": true,
+        "criar": true,
+        "editar": true,
+        "deletar": true,
+        "exportar": true,
+        "auditoria": true
+      }
+    },
+    {
+      "id": "gerente",
+      "nome": "Gerente",
+      "descricao": "Acesso a leitura e edição de módulos",
+      "permissoes": {
+        "dashboard": true,
+        "nao_conformidades": true,
+        "riscos": true,
+        "soa": true,
+        "politicas": true,
+        "contexto": true,
+        "processos": true,
+        "objetivos": true,
+        "mudancas": true,
+        "usuarios": false,
+        "criar": true,
+        "editar": true,
+        "deletar": false,
+        "exportar": true,
+        "auditoria": true
+      }
+    },
+    {
+      "id": "usuario",
+      "nome": "Usuário",
+      "descricao": "Acesso limitado a leitura",
+      "permissoes": {
+        "dashboard": true,
+        "nao_conformidades": true,
+        "riscos": true,
+        "soa": true,
+        "politicas": true,
+        "contexto": true,
+        "processos": true,
+        "objetivos": true,
+        "mudancas": true,
+        "usuarios": false,
+        "criar": false,
+        "editar": false,
+        "deletar": false,
+        "exportar": false,
+        "auditoria": false
+      }
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Marcos Dias",
+      "email": "marcos.dias@liderbpo.com.br",
+      "grupo": "admin",
+      "senha": "Lider@2413",
+      "ativo": true,
+      "data_criacao": "2025-03-13",
+      "ultimo_acesso": "2025-03-13T12:23:00Z"
+    }
+  ],
+  "auditoria_usuarios": [
+    {
+      "id": 1,
+      "data": "2025-03-13T12:00:00Z",
+      "usuario": "Sistema",
+      "acao": "Criação",
+      "descricao": "Usuário administrador inicial criado",
+      "detalhes": "Marcos Dias - marcos.dias@liderbpo.com.br"
+    }
+  ]
+}

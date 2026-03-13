@@ -1,0 +1,41 @@
+{
+  "objetivos": [
+    {
+      "id": 1,
+      "titulo": "Satisfação do Cliente",
+      "descricao": "Assegurar a transparência nas relações com nossos clientes, proporcionando comprometimento e responsabilidades, garantindo a excelência nos serviços prestados.",
+      "meta": "Atingir índice de satisfação do cliente (NPS) superior a 90%."
+    },
+    {
+      "id": 2,
+      "titulo": "Segurança da Informação - Confidencialidade",
+      "descricao": "Garantir que o acesso à informação seja obtido somente por pessoas devidamente autorizadas pela empresa, protegendo dados sensíveis contra vazamentos.",
+      "meta": "Zero incidentes de acesso não autorizado a dados críticos."
+    },
+    {
+      "id": 3,
+      "titulo": "Disponibilidade dos Serviços",
+      "descricao": "Assegurar que a informação e os serviços estejam disponíveis para as pessoas autorizadas sempre que se faça necessário, minimizando interrupções.",
+      "meta": "Manter disponibilidade dos sistemas críticos em 99.9%."
+    },
+    {
+      "id": 4,
+      "titulo": "Integridade dos Dados",
+      "descricao": "Garantir que a informação esteja completa e íntegra, sem modificações ou destruições não autorizadas ou acidentais durante seu ciclo de vida.",
+      "meta": "100% de integridade verificada em backups e logs de auditoria."
+    },
+    {
+      "id": 5,
+      "titulo": "Capacitação e Valorização Profissional",
+      "descricao": "Promover a crescente capacitação dos colaboradores de forma a valorizar o profissional e aumentar a eficácia operacional do SGI.",
+      "meta": "Mínimo de 40 horas de treinamento anual por colaborador."
+    },
+    {
+      "id": 6,
+      "titulo": "Melhoria Contínua do SGI",
+      "descricao": "Aprimorar constantemente os processos internos para aumentar a eficácia do Sistema de Gestão Integrado (ISO 9001, 27001 e 27701).",
+      "meta": "Redução de 20% no tempo de resposta a não conformidades."
+    }
+  ],
+  "auditoria": []
+}

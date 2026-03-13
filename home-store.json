@@ -1,0 +1,33 @@
+{
+  "company_info": {
+    "foco": "Prestamos serviços de Tercerização, com foco em locação de mão de obra para empresas micro, pequena e médio porte.",
+    "forca_venda": "O principal canal de vendas da empresa é através do site, redes sociais e indicações.",
+    "cobertura": "Atuamos em nível nacional, com maior parte da organização localizado no estado do Rio de Janeiro.",
+    "forca_trabalho": "Funcionários próprios.",
+    "dependencia_fornecedores": "Baixo grau de dependência dos fornecedores.",
+    "poder_clientes": "Baixo poder de influência dos cliente, estamos dentro da margem de preço comercial.",
+    "barreira_entrada": "A barreira de entrada é fácil.",
+    "produtos_substitutos": "Seleção e agenciamento de mão de obra.",
+    "rivalidade_concorrentes": "Nossa relação com o mercado é agressivo, com muitos concorrentes assediando nossos clientes."
+  },
+  "identidade": {
+    "missao": "Oferecer a prestação de serviços nos modelos; BPO, Contact Center e BI, com qualidade, visando atender a necessidade de cada cliente e gerar o bem-estar dos colaboradores.",
+    "visao": "Ser uma empresa de referência nacional e reconhecida no mercado como uma excelente prestadora de serviços, buscando a satisfação de seus clientes e colaboradores.",
+    "valores": "Garra e ética, Comprometimento com clientes e colaboradores, Inovação, Responsabilidade na prestação dos serviços."
+  },
+  "sgi": {
+    "escopo": "Gerenciamento e operação do sistema de gestão da qualidade, segurança da informação e privacidade no tratamento de dados pessoais, nas atividades de prestação de serviços de BPO (Business Process Outsourcing) nas dependências do cliente, contact center e BI (Business Intelligence) com atuação nacional.",
+    "itens_nao_aplicaveis": "7.1.5.1 - Empresa não possui equipamentos que necessitam de calibração / 8.3 - Empresa não realiza serviços de projeto e desenvolvimento"
+  },
+  "audit_trail": [
+    {
+      "data": "2026-03-13T10:30:00Z",
+      "responsavel": "marcos.dias@liderbpo.com.br",
+      "acao": "Criação",
+      "campo": "Todas as informações",
+      "valor_anterior": null,
+      "valor_novo": "Dados iniciais importados",
+      "descricao": "Importação inicial dos dados da página principal"
+    }
+  ]
+}

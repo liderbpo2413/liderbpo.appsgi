@@ -1,0 +1,45 @@
+{
+  "processos": [
+    {
+      "nome": "RECURSOS HUMANOS",
+      "dono": "JULIANE SALAS (GERENTE DE RH)",
+      "piloto": "ETELVINA FREITAS (ANALISTA DE RH)\nAQUILA ARAUJO (ANALISTA DE RH)"
+    },
+    {
+      "nome": "DEPARTAMENTO PESSOAL",
+      "dono": "CARLA ALESSANDRA (GERENTE DE DP)",
+      "piloto": "JOSIANE / VITORIA (ANALISTA DE DP)\nMARIANA PIRES / DANIELLE (ASSISTENTE DE DP)\nMAYARA(ASSISTENTE DE DP)"
+    },
+    {
+      "nome": "FINANCEIRO",
+      "dono": "EDUARDO BRAGA (CEO)",
+      "piloto": "GISELLE COUTINHO (GERENTE FINANCEIRO)"
+    },
+    {
+      "nome": "COMERCIAL",
+      "dono": "LUANA RAMOS (GERENTE COMERCIAL)",
+      "piloto": "LUANA RAMOS (GERENTE COMERCIAL)"
+    },
+    {
+      "nome": "SGSI (Sistema de Gestão da Segurança da Informação)",
+      "dono": "MARCOS DIAS  (T.I)",
+      "piloto": "MARCOS DIAS  (T.I)\nVALDEIR JUNIOR (TI)"
+    },
+    {
+      "nome": "Alta direção",
+      "dono": "EDUARDO BRAGA (CEO)",
+      "piloto": "EDUARDO BRAGA (CEO)"
+    },
+    {
+      "nome": "Compras/Aquisição",
+      "dono": "EDUARDO BRAGA (CEO)",
+      "piloto": "GISELLE COUTINHO (GERENTE FINANCEIRO)"
+    },
+    {
+      "nome": "Aval. e Tratamento de Riscos",
+      "dono": "DPO / TI / CEO",
+      "piloto": "EDUARDO BRAGA (CEO)\nMARCOS DIAS  (T.I)"
+    }
+  ],
+  "auditoria": []
+}

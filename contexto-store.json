@@ -1,0 +1,70 @@
+{
+  "swot": {
+    "forcas": [
+      "Experiência consolidada em terceirização de mão de obra",
+      "Equipe qualificada e comprometida",
+      "Certificações ISO (9001, 27001, 27701)",
+      "Conformidade com LGPD",
+      "Infraestrutura tecnológica moderna"
+    ],
+    "fraquezas": [
+      "Dependência de tecnologia externa",
+      "Limitações de recursos financeiros",
+      "Processos ainda em evolução",
+      "Equipe reduzida em algumas áreas",
+      "Capacidade produtiva limitada"
+    ],
+    "oportunidades": [
+      "Crescimento da demanda por terceirização",
+      "Novos projetos do mercado",
+      "Armazenamento em nuvem mantendo as informações seguras e com backup",
+      "Evolução tecnológica (Automação e RPA) que pode aumentar a eficiência dos serviços",
+      "Aumento da exigência de certificações (ISO/ LGPD), para novos processos, gerando vantagem competitiva"
+    ],
+    "ameacas": [
+      "Novas Tecnologias",
+      "Exigências crescentes de compliance que podem elevar custos operacionais",
+      "Alterações regulatórias frequentes (Trabalhista, Fiscais, LGPD)",
+      "Ataques cibernéticos e riscos de vazamento de dados",
+      "Risco à reputação em caso de incidentes com dados pessoais ou falhas de qualidade"
+    ]
+  },
+  "stakeholders": [
+    {
+      "nome": "Sócio Proprietário",
+      "necessidade": "nan",
+      "monitoramento": "Retorno sobre o investimento."
+    },
+    {
+      "nome": "Colaboradores",
+      "necessidade": "nan",
+      "monitoramento": "Oportunidades de capacitação e desenvolvimento profissional."
+    },
+    {
+      "nome": "Clientes",
+      "necessidade": "nan",
+      "monitoramento": "Prestação de serviços conforme expectativas e exigências acordadas."
+    },
+    {
+      "nome": "Clientes dos Clientes",
+      "necessidade": "nan",
+      "monitoramento": "Garantia da segurança dos dados pessoais fornecidos."
+    },
+    {
+      "nome": "Fornecedores",
+      "necessidade": "nan",
+      "monitoramento": "Cumprimento dos requisitos contratuais e padrões de qualidade acordados."
+    },
+    {
+      "nome": "Gestão de DP (controlador, operador e titular)",
+      "necessidade": "nan",
+      "monitoramento": "Acordos, orientações claras e proteção adequada dos dados pessoais dos colaboradores."
+    },
+    {
+      "nome": "ANPD",
+      "necessidade": "nan",
+      "monitoramento": "Cumprimento das obrigações legais relacionadas à proteção de dados pessoais."
+    }
+  ],
+  "auditoria": []
+}

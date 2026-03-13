@@ -1,0 +1,35 @@
+{
+  "auditorias": [
+    {
+      "id": 1,
+      "titulo": "Auditoria Interna - Processo de Vendas",
+      "dataPlanejada": "2026-03-15",
+      "dataRealizada": "2026-03-15",
+      "auditor": "Marcos Dias",
+      "escopo": "Avaliação do processo de vendas e conformidade com políticas",
+      "achados": "2 não conformidades menores identificadas",
+      "status": "Concluída",
+      "relatorio": "Relatório disponível em anexo",
+      "auditoria": []
+    },
+    {
+      "id": 2,
+      "titulo": "Auditoria Interna - Segurança da Informação",
+      "dataPlanejada": "2026-04-01",
+      "dataRealizada": null,
+      "auditor": "Gustavo Bello",
+      "escopo": "Avaliação dos controles de segurança da informação",
+      "achados": "Pendente",
+      "status": "Planejada",
+      "relatorio": "Será preenchido após conclusão",
+      "auditoria": []
+    }
+  ],
+  "status": [
+    "Planejada",
+    "Em Execução",
+    "Concluída",
+    "Cancelada"
+  ],
+  "auditoria": []
+}

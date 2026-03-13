@@ -1,0 +1,54 @@
+{
+  "incidentes": [
+    {
+      "id": 1,
+      "titulo": "Acesso não autorizado ao servidor",
+      "data": "2026-03-10",
+      "tipo": "Violação de Segurança",
+      "severidade": "Crítica",
+      "descricao": "Tentativa de acesso não autorizado ao servidor de produção",
+      "impacto": "Potencial comprometimento de dados de clientes",
+      "acoesTomadas": "Bloqueio de IP, análise de logs, notificação ao CISO",
+      "status": "Resolvido",
+      "responsavel": "Marcos Dias",
+      "dataResolucao": "2026-03-10",
+      "auditoria": []
+    },
+    {
+      "id": 2,
+      "titulo": "Falha de backup",
+      "data": "2026-03-08",
+      "tipo": "Falha Operacional",
+      "severidade": "Alta",
+      "descricao": "Falha na execução do backup automático noturno",
+      "impacto": "Risco de perda de dados",
+      "acoesTomadas": "Execução manual de backup, investigação da causa raiz",
+      "status": "Resolvido",
+      "responsavel": "Gustavo Bello",
+      "dataResolucao": "2026-03-08",
+      "auditoria": []
+    }
+  ],
+  "tipos": [
+    "Violação de Segurança",
+    "Falha Operacional",
+    "Erro de Configuração",
+    "Ataque Externo",
+    "Indisponibilidade de Serviço",
+    "Vazamento de Dados",
+    "Outro"
+  ],
+  "severidades": [
+    "Crítica",
+    "Alta",
+    "Média",
+    "Baixa"
+  ],
+  "status": [
+    "Aberto",
+    "Em Investigação",
+    "Resolvido",
+    "Fechado"
+  ],
+  "auditoria": []
+}

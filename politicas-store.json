@@ -1,0 +1,164 @@
+{
+  "lastId": 7,
+  "lastAuditId": 8,
+  "politicas": [
+    {
+      "id": 7,
+      "nome_artigo": "Política de Uso de Dispositivos Móveis",
+      "departamento": "RH",
+      "status": "Cancelado",
+      "data_criacao": "2024-01-10",
+      "validade_dias": 365,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.434Z",
+      "updated_at": "2026-03-13T13:32:58.434Z"
+    },
+    {
+      "id": 6,
+      "nome_artigo": "Procedimento de Auditoria Interna",
+      "departamento": "Qualidade",
+      "status": "Reprovado",
+      "data_criacao": "2025-07-01",
+      "validade_dias": 365,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.423Z",
+      "updated_at": "2026-03-13T13:32:58.423Z"
+    },
+    {
+      "id": 5,
+      "nome_artigo": "Manual de Gestão de Qualidade ISO 9001",
+      "departamento": "Qualidade",
+      "status": "Aprovado",
+      "data_criacao": "2025-03-10",
+      "validade_dias": 730,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.412Z",
+      "updated_at": "2026-03-13T13:32:58.412Z"
+    },
+    {
+      "id": 4,
+      "nome_artigo": "Política de Controle de Acesso",
+      "departamento": "TI",
+      "status": "Em Aprovação",
+      "data_criacao": "2026-02-20",
+      "validade_dias": 365,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.400Z",
+      "updated_at": "2026-03-13T13:32:58.400Z"
+    },
+    {
+      "id": 3,
+      "nome_artigo": "Procedimento de Backup e Recuperação",
+      "departamento": "TI",
+      "status": "Aprovado",
+      "data_criacao": "2024-06-01",
+      "validade_dias": 180,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.389Z",
+      "updated_at": "2026-03-13T13:32:58.389Z"
+    },
+    {
+      "id": 2,
+      "nome_artigo": "Política de Privacidade de Dados (LGPD)",
+      "departamento": "Jurídico",
+      "status": "Aprovado",
+      "data_criacao": "2025-01-15",
+      "validade_dias": 365,
+      "arquivo_nome": null,
+      "arquivo_path": null,
+      "created_at": "2026-03-13T13:32:58.377Z",
+      "updated_at": "2026-03-13T13:32:58.377Z"
+    },
+    {
+      "id": 1,
+      "nome_artigo": "Política de Segurança da Informação",
+      "departamento": "TI",
+      "status": "Aprovado",
+      "data_criacao": "2026-03-09",
+      "validade_dias": 365,
+      "arquivo_nome": "test.pdf",
+      "arquivo_path": "1773408625834_test.pdf",
+      "created_at": "2026-03-13T13:30:12.389Z",
+      "updated_at": "2026-03-13T13:30:25.836Z"
+    }
+  ],
+  "auditoria": [
+    {
+      "id": 8,
+      "politica_id": 7,
+      "acao": "Criação",
+      "responsavel": "Juliana Costa",
+      "descricao": "Artigo criado.",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.434Z"
+    },
+    {
+      "id": 7,
+      "politica_id": 6,
+      "acao": "Criação",
+      "responsavel": "Roberto Silva",
+      "descricao": "Reprovado por inconsistências",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.423Z"
+    },
+    {
+      "id": 6,
+      "politica_id": 5,
+      "acao": "Criação",
+      "responsavel": "Fernanda Lima",
+      "descricao": "Manual revisado para nova versão",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.412Z"
+    },
+    {
+      "id": 5,
+      "politica_id": 4,
+      "acao": "Criação",
+      "responsavel": "Marcos Dias",
+      "descricao": "Artigo criado.",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.400Z"
+    },
+    {
+      "id": 4,
+      "politica_id": 3,
+      "acao": "Criação",
+      "responsavel": "Carlos Mendes",
+      "descricao": "Procedimento atualizado",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.389Z"
+    },
+    {
+      "id": 3,
+      "politica_id": 2,
+      "acao": "Criação",
+      "responsavel": "Ana Paula",
+      "descricao": "Política criada conforme LGPD",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:32:58.377Z"
+    },
+    {
+      "id": 2,
+      "politica_id": 1,
+      "acao": "Upload de Arquivo",
+      "responsavel": "Marcos Dias",
+      "descricao": "Aprovação e upload do arquivo",
+      "arquivo_nome": "test.pdf",
+      "created_at": "2026-03-13T13:30:25.836Z"
+    },
+    {
+      "id": 1,
+      "politica_id": 1,
+      "acao": "Criação",
+      "responsavel": "Marcos Dias",
+      "descricao": "Criação inicial da política",
+      "arquivo_nome": null,
+      "created_at": "2026-03-13T13:30:12.389Z"
+    }
+  ]
+}
